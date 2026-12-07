@@ -281,14 +281,21 @@ die Leitungsüberlastung durch Steckersolargeräte
 In Irland macht man sich da auch keine Sorgen und [erlaubt sogar 6&nbsp;kW für
 einphasige bzw. 11&nbsp;kW für dreiphasige Einspeisung](
 https://www.energiezukunft.eu/erneuerbare-energien/solar/grosszuegige-bagatellgrenze-fuer-pv-anlagen/)
-zu einfachen Anschluss- und Abrechnungsregeln.\
+zu einfachen Anschluss- und Abrechnungsregeln.
+
 In Deutschland [schreibt VDE&nbsp;V 0100-551-1 vor](
 https://myblogexperience.de/balkonkraftwerk-warum-nur-600-watt-teil-2/),
 dass die Strombelastbarkeit des Leiters größer sein muss als der Nennstrom
 der Sicherung und der Ausgangsstrom des Netzwechselrichters zusammen.
-Dann ist man auf jeden Fall auf der sicheren Seite, aber von dieser Regel hat
-man als Nichtelektriker wenig, weil man die Belastbarkeit der Leitung kaum
-wissen wird und man auch nicht einfach den Sicherungsautomaten wechseln kann.
+Dann ist man auf der sicheren Seite, aber von dieser Regel hat man als
+Nichtelektriker wenig, wenn man die Belastbarkeit der Leitung nicht kennt.\
+Einen guten Anhaltspunkt liefert da ein [Online-Rechner](
+https://pro-converter.com/elektro/balkonkraftwerk-absicherung/),
+der die Belastbarkeit der Leitung aus Querschnitt (1,5, 2,5 oder 4 mm²) und
+Verlegeart ableitet und für die Summe aus Nennstrom des Leitungsschutzschalters
+und Einspeisestrom des Wechselrichters berechnet, ob unter
+üblichen Rahmenbedingungen eine kritische Erwärmung auftreten kann.
+
 <!--
 Besonders in Deutschland herrscht die Neigung, alles möglichst idiotensicher zu
 machen, damit unter keinen Umständen etwas passieren kann. Dann besteht aber
@@ -296,14 +303,12 @@ die Gefahr, dass das Verhältnis von Aufwand zu Nutzen viel zu ungünstig wird.
 https://www.mydealz.de/comments/permalink/40887036
 -->
 
-Was relativ einfach zu machen ist,
-um das das Risiko einer eventuellen Leitungsüberlastung zu verringern,
-ist die Sicherung bzw. den Schutzschalter von 16&nbsp;A auf z.B. 10 oder
-13&nbsp;A zu reduzieren.\
-Eine (allerdings relativ aufwendige) Möglichkeit,
-das potentielle Überlastungsproblem ganz auszuschalten,
-wäre für die kleine PV-Anlage eine Extra-Leitung zum Unterverteiler zu legen,
-auf der sicher keine (starken) Verbraucher angeschlossen werden.
+Um das das Risiko einer eventuellen Leitungsüberlastung zu verringern,
+könnte man für den PV-Anschluss eine Extra-Leitung zum Unterverteiler legen,
+was aber relativ aufwendig ist und eine bauliche Veränderung darstellt.
+Eine geschicktere Maßnahme ist, die Stärke des Sicherungsautomaten (oder
+des Schutzschalters) von 16&nbsp;A auf z.B. 10 oder 13&nbsp;A zu reduzieren.
+Allerdings sollte auch diese Maßnahme durch eine Elektro-Fachkraft erfolgen.
 
 #### Kappungsverlust durch Drosselung auf 600 bzw. 800&nbsp;W {#Kappungsverlust}
 
